@@ -1,3 +1,3 @@
-# ![World Meteorological Organization](https://community.wmo.int/themes/wmo/logo.png) WMO Task Team on Open Source (TT-OS)
+# ![World Meteorological Organization](https://community.wmo.int/themes/wmo/logo.png) WMO Task Team on Open Source Software (TT-OSS)
 
-[TT-OS](https://community.wmo.int/governance/commission-membership/commission-observation-infrastructures-and-information-systems-infcom/commission-infrastructure-national-representatives/infcom-management-group/standing-committee-information-management-and-technology-sc-imt/TODO) develops and manages WMO's Open Source framework, strategies, guidelines, and best practices.
+[TT-OSS](https://community.wmo.int/governance/commission-membership/commission-observation-infrastructures-and-information-systems-infcom/commission-infrastructure-national-representatives/infcom-management-group/standing-committee-information-management-and-technology-sc-imt/TODO) develops and manages WMO's Open Source framework, strategies, guidelines, and best practices.
