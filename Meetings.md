@@ -1,4 +1,4 @@
 # Meetings
 
 > Note: list order is date descending
-* [YYYY-MM-DD](Meeting-YYYY-MM-DD) Kick off meeting
+* [2025-02-05](Meeting-2025-02-05) Kick off meeting
